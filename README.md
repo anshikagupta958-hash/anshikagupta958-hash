@@ -97,11 +97,14 @@ MongoDB
 
 Git • GitHub • VS Code • JWT • Leaflet
 
-📊 GitHub Streak
+## 🌐 Portfolio
+
+🔗 [View My Portfolio](https://anshika-gupta-portolio.vercel.app)
+
+---
 
 🔗 Connect with Me
 💼 LinkedIn: https://www.linkedin.com/in/anshika-gupta-9ba52a390/
-🧩 LeetCode: https://leetcode.com/u/guptaanshika/
 📧 Email: anshikagupta958@gmail.com
 💡 Philosophy
 
