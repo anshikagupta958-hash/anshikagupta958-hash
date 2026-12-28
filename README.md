@@ -21,7 +21,7 @@ I'm a passionate MCA student exploring **software development, programming, and 
 
 ## 🚀 Featured Work
 
-### 🔹 KAVACHH: AI-Powered Disaster Rescue System (MCA Team Project)
+### 🔹 KAVACHH: AI-Powered Disaster Rescue System 
 
 - 🚨 Incident reporting and emergency prioritization
 - 🧠 AI-based victim detection and damage assessment
@@ -62,7 +62,7 @@ Git • GitHub • VS Code • JWT • Leaflet
 
 ## 🌐 Portfolio
 
-🔗 [View My Portfolio](https://anshika-gupta-portolio.vercel.app)
+🔗 https://anshika-gupta-portfolio-azure.vercel.app/
 
 ---
 
